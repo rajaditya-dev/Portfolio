@@ -1,0 +1,26 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.idea/
+.vscode/
+*.code-workspace
+
+# Local environment and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+
+# Local browser-test artifacts
+.chrome-test/
+.edge-test/
+portfolio-preview.png
